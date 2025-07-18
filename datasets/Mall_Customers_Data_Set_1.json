@@ -54,7 +54,6 @@
   },
   "tags": [],
   "params": {
-    "uploadBoxId": "f88ae0d99bb3c5a8abfaa3be59ce9c67523d645c22ea14d15654bbea3d0ed02d",
     "uploadConnection": "Default (in DSS data dir.)",
     "notReadyIfEmpty": false,
     "sheetName": "Mall_Customers",
