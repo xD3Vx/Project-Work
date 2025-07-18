@@ -86,8 +86,15 @@
     }
   },
   "schema": {
-    "columns": [],
-    "userModified": true
+    "columns": [
+      {"name":"CustomerID","type":"bigint"},
+      {"name":"Genre","type":"string"},
+      {"name":"Age","type":"bigint"},
+      {"name":"Annual Income (k$)","type":"bigint"},
+      {"name":"Spending Score (1-100)","type":"bigint"},
+      {"name":"Cluster","type":"int"}
+    ],
+    "userModified": false
   },
   "typeSystemVersion": "V2",
   "dkuProperties": [],
