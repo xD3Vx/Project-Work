@@ -403,8 +403,8 @@
           "heatDensityMapIntensity": 0.5,
           "heatDensityMapRadius": 0.5,
           "singleColor": "#2678B1",
-          "transparency": 0.75,
-          "colorPalette": "default",
+          "transparency": 1.0,
+          "colorPalette": "Set2",
           "customPalette": {
             "id": "__dku_custom__",
             "name": "Custom Palette",
@@ -567,6 +567,7 @@
           },
           "displayPointer": false
         },
+        "thumbnailData": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAHgAAABQCAYAAADSm7GJAAAAAXNSR0IArs4c6QAAA8RJREFUeF7tnc9rE0EUx98kmlyKCN568CDkz2iSkzdvRbBJQEWjnhQExUNKwXipp96aplBQA0XUoyAepGuOehFv1UMFi6LgQfRgmxmp3dTdNT/G7bzlJf32uNl98/r9zHfmzWY6VYSfvgpUvdZ3Ipro3mAMXWsWSgujJJkapWSTzhWAk1Y84fYAOGHBk24OgJNWPOH2ADhhwZNuDoCTVjzQ3tkXK0ez6ex8MAVNnWfNfOWxq7RcAb7gPZiO5rScLz9yleegOGKq6Gr73nHS6SchYFrfWi5Wnvf6BXYAZ9KZb8HPDOnpfoDnzFxqs52bDd6vOmqjUZxZqXqtL+E4ptbMlxddAa56rfdEdKLbhlJUb0yVagcR8EYE8EnaTr9JZYwXAqDM9a3trXYvwBOHsk9/bG+9ColnzJ3J/LvVzZe5TgiwVud9wL+I6PDeepfMlTiAL621clFojUJpHYCJyHdwP8CfIoBPDQH8MwK45BLwxbX7p6Mgm4XKw6rX+khEk4HPZpfypdsAPGKAq17rKxEd2wOpzc2lYnkegAdMOqPkYACOUT0AcAzRLB6RVkWPxBwMB1v0rOgtcHAM0SwegYN318H/tUyCgy16FhyMFx2kte6+6BC1DoaD4eCuAnjR0VUCRVYMV1g8giILRZZFN3FwCxzsQMQeIeBgOJinZ2GZhGUSlkkOvIUhGkO0g25kEQJFloVIMW6Bg+HgGN0mxiNwcAzRLB6Bg+Fgi27i4BY42IGIeNHhZtus7bdJSqVqjakzdeyqHNNdlQAcGFLGcYgGYADmmXgDUVFFM1bRcDAcDAf7f3w2knuy4GA4GA6Gg/fXB1BkMRZZRIRdldhVuT+HDnsaDoaDh/URN5+P45ssDNFjXkUDMAC7Gf4GRMEcjDmYvZP9aQBzMI/OcDCjg/GqEnMwj23xdeGuAirmSXfYshOjX2IOjiGaxSOYgzEHW3QTB7eMo4NRZI15kQXA/wJ+HRwMtNYz/vfBb4PXjTLn/NNm10PXSV/2jxP+EBpUjLnqnzb7OXhdaXVjyHnR4XOkDdV3/q1O9Hxp0uZu4DDSTLcNpVILgX3RR/5ep8UDd160g1EeIXooIKbIAh0eBQCYR1cxUQFYDAqeRACYR1cxUQFYDAqeRACYR1cxUQFYDAqeRACYR1cxUQFYDAqeRACYR1cxUQFYDAqeRACYR1cxUQFYDAqeRACYR1cxUQFYDAqeRACYR1cxUQFYDAqeRACYR1cxUQFYDAqeRACYR1cxUQFYDAqeRACYR1cxUQFYDAqeRH4DF/y9BaQbgVUAAAAASUVORK5CYII\u003d",
         "useLiveProcessingIfAvailable": true,
         "legendPlacement": "OUTER_RIGHT",
         "legendFormatting": {
