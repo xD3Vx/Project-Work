@@ -143,6 +143,7 @@
   },
   "name": "MallCustomerSegmentation",
   "projectStatus": "Sandbox",
+  "imgPattern": 5,
   "metrics": {
     "probes": [],
     "engineConfig": {
@@ -205,6 +206,7 @@
     },
     "lastModifiedOn": 1752865448008
   },
+  "description": "save",
   "shortDesc": "The project *MallCustomerSegmentation* was created by dev chadalwada on Jul 19th 2025",
   "tags": [],
   "customFields": {},
